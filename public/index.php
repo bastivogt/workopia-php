@@ -2,4 +2,9 @@
 
 require_once "../helpers.php";
 
-require_once basePath("views/home.view.php");
+
+
+$uri = $_SERVER["REQUEST_URI"];
+// dd($uri);
+
+require basePath("router.php");
